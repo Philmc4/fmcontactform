@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <title>Frontend Mentor | Contact form</title>
+  </head>
+  <body>
+    <div class="success-message hidden" id="success-message">
+      <div class="message-title">
+        <img src="./images/icon-success-check.svg" alt="" class="check-icon" />
+        <p class="text-2">Message Sent!</p>
+      </div>
+      <p class="text-4">
+        Thanks for completing the form. We’ll be in touch soon!
+      </p>
+    </div>
+    <main>
+      <div class="form-container">
+        <h1 class="text-1">Contact Us</h1>
+        <form novalidate id="form">
+          <div class="name-inputs">
+            <div class="form-group">
+              <label class="text-4-label" for=""
+                >First Name <span class="star">*</span></label
+              >
+              <input
+                type="text"
+                class="text-3"
+                id="first-name"
+                aria-required="true"
+                autocomplete="given-name"
+                name="first-name"
+              />
+              <span class="error hidden" id="first-name-error"
+                >This field is required</span
+              >
+            </div>
+            <div class="form-group">
+              <label class="text-4-label" for=""
+                >Last Name <span class="star">*</span></label
+              >
+              <input
+                type="text"
+                class="text-3"
+                id="last-name"
+                aria-required="true"
+                autocomplete="family-name"
+                name="last-name"
+              />
+              <span class="error hidden">This field is required</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="text-4-label" for=""
+              >Email Address <span class="star">*</span></label
+            >
+            <input
+              type="email"
+              class="text-3"
+              id="email"
+              aria-required="true"
+              autocomplete="email"
+              name="email-field"
+            />
+            <span class="error valid hidden"
+              >Please enter a valid email adddress</span
+            >
+          </div>
+          <div class="form-group radio">
+            <label class="text-4-label" for="query"
+              >Query Type <span class="star">*</span></label
+            >
+            <div id="query">
+              <div class="query-type">
+                <input
+                  type="radio"
+                  id="option1"
+                  name="query-type"
+                  aria-required="true"
+                />
+                <label class="text-4-label" for="option1"
+                  >General Enquiry</label
+                >
+              </div>
+              <div class="query-type">
+                <input
+                  type="radio"
+                  id="option2"
+                  name="query-type"
+                  aria-required="true"
+                />
+                <label class="text-4-label" for="option2"
+                  >Support Request</label
+                >
+              </div>
+            </div>
+            <span class="error hidden radio-error" id="radio-error"
+              >Please select a query type</span
+            >
+          </div>
+          <div class="form-group">
+            <label class="text-4-label" for="Message"
+              >Message <span class="star">*</span></label
+            >
+            <textarea
+              name=""
+              id="message"
+              rows="4"
+              aria-required="true"
+              class="text-3"
+              name="message-area"
+            ></textarea>
+            <span class="error hidden">This field is required</span>
+          </div>
+          <div class="form-group checkbox">
+            <div class="consent">
+              <input
+                type="checkbox"
+                id="consent"
+                aria-required="true"
+                name="consent-input"
+              />
+              <label class="text-4-label" for="consent"
+                >I consent to being contacted by the team
+                <span class="star">*</span></label
+              >
+              <span class="error hidden">To submit this form....</span>
+            </div>
+          </div>
+          <button type="submit" id="submit-btn" class="text-2">Submit</button>
+        </form>
+      </div>
+    </main>
+  </body>
+</html>
